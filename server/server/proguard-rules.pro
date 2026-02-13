@@ -1,0 +1,2 @@
+-keep class io.qabulls.* { *; }
+-keep class io.liriliri.aya.* { *; }
